@@ -1,0 +1,13 @@
+# dahlia-oss local ignores (8653e0)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+.mypy_cache/
+coverage.xml
+*.log
